@@ -50,19 +50,17 @@ h1, h2, h3, h4, h5, h6 {
 #root, #__next {
   isolation: isolate;
 }
+body {
+    background-color: #261c1c;
 
-body{
-    height: 200vh;
 }
-
 header {
-    position: fixed;
+    border-bottom: 3px solid rgb(53, 36, 4);
     width: 100%;
     height: 10vh;
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: #261c1c;
     font-size: large;
     font-weight: bold;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -74,7 +72,9 @@ nav {
     align-items: center;
     gap: 20px;
 }
-
+header h2 {
+    color: rgb(255, 214, 159);
+}
 button {
     border: none;
     border-radius: 10px;
@@ -91,4 +91,40 @@ button:hover{
 button:active{
     transform: scale(0.95);
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+#content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#hero1 {
+    height: 90vh;
+    width: 90vw;
+    background-image: url("./images/hero1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    padding-top: 100px;
+    
+   
+    
+}
+#hero2 {
+    border: 2px solid red;
+    height: 90vh;
+}
+#par1 {
+    font-weight: bolder;
+    font-size: larger;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    color:rgb(222, 255, 219) ;
+    background-color: rgba(0, 0, 0, 0.655);
+}
+#par1 p{
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }
