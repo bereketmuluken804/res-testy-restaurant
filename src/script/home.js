@@ -1,5 +1,6 @@
 export function loadHomePage(content){
     content.innerHTML = `
+    <div id="homecontent">
     <section id="hero1">
             <div class="par">
                 <h1>Res Testy Restaurant</h1>
@@ -13,5 +14,6 @@ export function loadHomePage(content){
                 <h2>Checkout Our Menu.</h2>
             </div>
         </section>
+    </div>
     `
 }

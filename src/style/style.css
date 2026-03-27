@@ -94,13 +94,15 @@ button:active{
     transform: scale(0.95);
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
 }
-#content {
+#homecontent {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
     padding: 10px;
 }
+
+/* Home page style */
 section {
     height: 90vh;
     width: 80vw;
@@ -125,6 +127,32 @@ section {
     font-family:Georgia, 'Times New Roman', Times, serif;
 
 }
+#content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+/* Menu page style */
+#menucontent{
+  width: 80%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  grid-auto-rows: min-content;
+  justify-items: center;
+  gap: 20px;
+}
+.menucard {
+  background-color: #ffefe2;
+  padding: 5px;
+  padding-bottom: 20px;
+  border-radius: 10px;
+}
+.menucard img {
+  border-radius: 5px;
+}
+
+
 footer{
   background-color: #eea404;
   display: flex;
@@ -136,6 +164,6 @@ footer{
   display: flex;
   justify-content: center;
   align-items: center;
-  
 }
+
 
