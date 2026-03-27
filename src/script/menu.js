@@ -1,5 +1,5 @@
 import heroImg from "../images/hero1.png";
-// import shiroImg from "../images/shiro.png";
+import shiroImg from "../images/shiro.png";
 // import tegabinoImg from "../images/tegabino.png";
 // import testiImg from "../images/testi.png";
 // import pastaBesigoImg from "../images/pasta-besigo.png";
@@ -12,7 +12,6 @@ import heroImg from "../images/hero1.png";
 // import sheklaTibseImg from "../images/shekla-tibse.png";
 // import kitfoImg from "../images/kitfo.png";
 // import agelgilImg from "../images/agelgil.png";
-let shiroImg = null;
 let tegabinoImg = null;
 let testiImg = null;
 let pastaBesigoImg = null;
@@ -60,7 +59,7 @@ export function loadMenuPage(content){
         const card = document.createElement("div");
         card.classList.add("menucard");
         card.innerHTML =`
-                <img src="${heroImg}" alt="${key} image" >
+                <img src="${fasting[key][1]===null? heroImg:fasting[key][1]}" alt="${key} image" >
                 <div class="info">
                     <h2 >${key}</h2>
                     <h3>Price: ${fasting[key][0]} Birr</h3>
