@@ -59,11 +59,13 @@ header {
     width: 100%;
     height: 10vh;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
     align-items: center;
     font-size: large;
     font-weight: bold;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 10px;
 }
 
 nav {
@@ -97,6 +99,7 @@ button:active{
     flex-direction: column;
     align-items: center;
     gap: 20px;
+    padding: 10px;
 }
 section {
     height: 90vh;
@@ -122,3 +125,17 @@ section {
     font-family:Georgia, 'Times New Roman', Times, serif;
 
 }
+footer{
+  background-color: #946500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px;
+}
+#madeby {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
