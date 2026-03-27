@@ -121,11 +121,28 @@ section {
     background-position: center center;
     padding-top: 100px;
 }
+@media (max-width: 1024px){
+  section {
+    background-size: contain;
+    width: 90vw;
+    height: 50vh;
+  }
+}
+
+@media (max-width: 600px){
+  section {
+    background-size: contain;
+    width: 100vw;
+    height: 40vh
+  }
+}
 #hero1 {
     background-image: url("../images/res-img.png");
 }
 #hero2 {
     background-image: url("..//images/hero1.png");
+    background-size: contain;
+
 }
 .par {
     text-align: center;
