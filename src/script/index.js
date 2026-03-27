@@ -6,7 +6,7 @@ const homebtn = document.querySelector("#home");
 const menubtn = document.querySelector("#menu");
 const aboutbtn = document.querySelector("#about");
 const content = document.querySelector("#content");
-
+// loadHomePage(content)
 homebtn.addEventListener('click', ()=>{
     loadHomePage(content);
 })

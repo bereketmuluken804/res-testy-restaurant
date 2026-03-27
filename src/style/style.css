@@ -140,6 +140,7 @@ section {
   justify-content: center;
   align-items: center;
   flex: 1;
+  
 }
 /* Menu page style */
 .menucontent{
@@ -176,4 +177,33 @@ footer{
   gap: 5px;
 }
 
-
+.about {
+  background-color: #1f0e00;
+  color: white;
+  margin: 20px;
+  padding: 20px;
+  width: 60%;
+  height: 60%;
+  border-radius: 5px;
+}
+.about h3 {
+  font-family: 'Courier New', Courier, monospace;
+}
+.about svg {
+  fill: white;
+  width: 40px;
+}
+svg{
+  fill: rgb(0, 0, 0);
+  width: 20px;
+}
+.svg-headings{
+  display: flex;
+  gap: 20px;
+}
+button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
