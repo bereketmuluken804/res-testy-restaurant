@@ -1,29 +1,18 @@
 import heroImg from "../images/hero1.png";
 import shiroImg from "../images/shiro.png";
-// import tegabinoImg from "../images/tegabino.png";
-// import testiImg from "../images/testi.png";
-// import pastaBesigoImg from "../images/pasta-besigo.png";
-// import pastaBatikiltImg from "../images/pasta-batikilt.png";
-// import beyayinetImg from "../images/beyayinet.png";
-// import dinichImg from "../images/dinich.png";
-// import misirImg from "../images/misir.png";
+import tegabinoImg from "../images/tegabino.jpg";
+import testiImg from "../images/testi.png";
+import pastaBesigoImg from "../images/pasta-besigo.webp";
+import pastaBatikiltImg from "../images/pasta-batikilt.webp";
+import beyayinetImg from "../images/beyayinet.webp";
+import dinichImg from "../images/dinich.png";
+import misirImg from "../images/misir.jpg";
 
-// import tibseImg from "../images/tibse.png";
-// import sheklaTibseImg from "../images/shekla-tibse.png";
-// import kitfoImg from "../images/kitfo.png";
-// import agelgilImg from "../images/agelgil.png";
-let tegabinoImg = null;
-let testiImg = null;
-let pastaBesigoImg = null;
-let pastaBatikiltImg = null;
-let beyayinetImg = null;
-let dinichImg = null;
-let misirImg = null;
+import tibseImg from "../images/tibse.jpg";
+import sheklaTibseImg from "../images/shekla-tibse.jpg";
+import kitfoImg from "../images/kitfo.webp";
+import agelgilImg from "../images/agelgil.png";
 
-let tibseImg = null;
-let sheklaTibseImg = null;
-let kitfoImg = null;
-let agelgilImg = null;
 
 const fasting = {
   "Shiro": [120, shiroImg],
@@ -45,10 +34,11 @@ const feasting = {
 
 export function loadMenuPage(content){
     content.innerHTML = `
-        <h1>Fasting Meals</h1>
+        <h1 class="menu-heading">Fasting Meals</h1>
         <div class="menucontent" id="fasting">
         </div>
-        <h1>Feasting Meals</h1>
+        <hr>
+        <h1 class="menu-heading">Feasting Meals</h1>
         <div class="menucontent" id="feasting">
         </div>
     `
@@ -59,7 +49,7 @@ export function loadMenuPage(content){
         const card = document.createElement("div");
         card.classList.add("menucard");
         card.innerHTML =`
-                <img src="${fasting[key][1]===null? heroImg:fasting[key][1]}" alt="${key} image" >
+                <img src="${fasting[key][1]===null? heroImg:fasting[key][1]}" alt="${key} image">
                 <div class="info">
                     <h2 >${key}</h2>
                     <h3>Price: ${fasting[key][0]} Birr</h3>
@@ -71,7 +61,7 @@ export function loadMenuPage(content){
         const card = document.createElement("div");
         card.classList.add("menucard");
         card.innerHTML =`
-                <img src="${heroImg}" alt="" >
+                <img src="${feasting[key][1]}" alt="${key} image">
                 <div class="info">
                     <h2>${key}</h2>
                     <h3>Price: ${feasting[key][0]} Birr</h3>

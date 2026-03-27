@@ -62,7 +62,6 @@ body {
 header {
     border-bottom: 3px solid rgb(53, 36, 4);
     width: 100%;
-    height: 10vh;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
@@ -70,7 +69,7 @@ header {
     font-size: large;
     font-weight: bold;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    margin: 10px 0;
+    margin: 20px 0;
     padding: 10px;
     flex-basis: auto;
 }
@@ -83,6 +82,9 @@ nav {
 }
 h1 {
     color: rgb(255, 214, 159);
+}
+header h1 {
+  cursor: pointer;
 }
 
 button {
@@ -117,9 +119,6 @@ section {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
-    display: flex;
-    flex-direction:column;
-    align-items: center;
     padding-top: 100px;
 }
 #hero1 {
@@ -131,9 +130,7 @@ section {
 .par {
     text-align: center;
     color:#eca100 ;
-    background-color: #0000008f;
     font-family:Georgia, 'Times New Roman', Times, serif;
-
 }
 #content{
   display: flex;
@@ -151,17 +148,34 @@ section {
   grid-auto-rows: min-content;
   justify-items: center;
   gap: 20px;
+  margin-bottom: 20px;
 }
 .menucard {
-  background-color: #ffefe2;
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; */
+  background-color: #ffcda5;
   padding: 5px;
   padding-bottom: 20px;
   border-radius: 10px;
 }
+.menucontent button {
+  justify-content: center;
+}
 .menucard img {
   border-radius: 5px;
+  width: 500px;
+  height: 350px;
+  object-position: center center;
+  object-fit: cover;
 }
-
+.menu-heading {
+  margin: 20px 0 ;
+}
+hr {
+  width: 80%;
+}
 
 footer{
   background-color: #eea404;
@@ -203,8 +217,14 @@ svg{
   gap: 20px;
 }
 button {
+  cursor: pointer;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 5px;
+}
+
+#menu2 {
+  height: 50px;
+  width: 150px;
 }
