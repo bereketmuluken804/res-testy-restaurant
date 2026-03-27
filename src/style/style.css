@@ -113,10 +113,10 @@ section {
     padding-top: 100px;
 }
 #hero1 {
-    background-image: url("./images/hero1.png");
+    background-image: url("../images/res-img.png");
 }
 #hero2 {
-    background-image: url("./images/res-img.png");
+    background-image: url("..//images/hero1.png");
 }
 .par {
     text-align: center;
@@ -126,7 +126,7 @@ section {
 
 }
 footer{
-  background-color: #946500;
+  background-color: #eea404;
   display: flex;
   flex-direction: column;
   align-items: center;

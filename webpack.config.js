@@ -4,7 +4,7 @@ import test from "node:test";
 
 export default {
   mode: "development",
-  entry: "./src/index.js",
+  entry: "./src/script/index.js",
   output: {
     filename: "main.js",
     path: path.resolve(import.meta.dirname, "dist"),
@@ -13,7 +13,7 @@ export default {
     
   plugins: [
     new HtmlWebpackPlugin({
-        template:"./src/index.html",
+        template:"./src/template/index.html",
     }),
   ],
   module: {
