@@ -1,5 +1,6 @@
 import '../style/style.css';
 import { loadHomePage } from './home.js';
+import { loadMenuPage} from './menu.js';
 
 const homebtn = document.querySelector("#home");
 const menubtn = document.querySelector("#menu");
@@ -8,5 +9,9 @@ const content = document.querySelector("#content");
 
 homebtn.addEventListener('click', ()=>{
     loadHomePage(content);
+})
+
+menubtn.addEventListener('click', ()=>{
+    loadMenuPage(content)
 })
 
